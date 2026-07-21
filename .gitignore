@@ -1,0 +1,7 @@
+# Build artifacts
+build/
+*.app/
+JSONTool
+
+# macOS
+.DS_Store
